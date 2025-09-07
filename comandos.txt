@@ -1,0 +1,39 @@
+    1  for u in cristiano ronaldo dayro messi james ; do mkdir -p /ksandoval712/$u/unab; mkdir -p /ksandoval712/$u/materias; mkdir -p /ksandoval712/$u/personal; touch /ksandoval712/$u/unab/semillero.txt; touch /ksandoval712/$u/materias/comandos.txt; touc /ksandoval712/$u/materias/materias.txt; touch /ksandoval712/$u/personal/datos.txt; done
+    2  for u in cristiano ronaldo dayro messi james ; do mkdir -p /ksandoval712/$u/unab; mkdir -p /ksandoval712/$u/materias; mkdir -p /ksandoval712/$u/personal; touch /ksandoval712/$u/unab/semillero.txt; touch /ksandoval712/$u/materias/comandos.txt; touch /ksandoval712/$u/materias/materias.txt; touch /ksandoval712/$u/personal/datos.txt; done
+    3  tree /ksandoval712
+    4  chmod 750 /ksandoval712/*
+    5  chmod -R 740 /ksandoval712/*/*
+    6  cd /ksandoval712
+    7  for u in cristiano ronaldo dayro messi jamesdo done;  s
+    8  for u in cristiano ronaldo dayro messi james ; do : tar -czvf /root/${u}.tar.gz $u : done; for u in cristiano ronaldo dayro messi james ; do : tar -czvf /root/${u}.tar.gz $u : done:;  ,; j; fgddg;  donde; done; fffffffffffffffffj;  s; 1; 1; for u in cristiano ronaldo dayro messi james ; do : tar -czvf /root/${u}.tar.gz $u : done; for u in cristiano ronaldo dayro messi james ; do : tar -czvf /root/${u}.tar.gz $u : done; r; r;  n; n; n; 
+    9  cd /ksandoval712
+   10  for u in cristiano ronaldo dayro messi james ; do : tar -czvf /root/${u}.tar.gz $u : done; for u in cristiano ronaldo dayro messi james ; do : tar -czvf /root/${u}.tar.gz $u : done;
+   11  for u in cristiano ronaldo dayro messi jamesdo : tar -czvf /root/${u}.tar.gz $u : done; for u in cristiano ronaldo dayro messi james ; do : tar -czvf /root/${u}.tar.gz $u : done;
+   12  for u in cristiano ronaldo dayro messi james; do tar -czvf /root/${u}.tar.gz $u; done
+   13  ls -l /root
+   14  s 
+   15  cd /
+   16  ls
+   17  cd /ksandoval712
+   18  ls
+   19  pwd
+   20  mkdir prueba
+   21  echo "Hola fedora" > saludo.txt
+   22  touch archivo.txt
+   23  nano archivo.txt
+   24  ifconfig
+   25  history
+   26  tree
+   27  cat archivo.txt
+   28  head -n 5 archivo.txt
+   29  more archivo.txt
+   30  tail -n 5 archivo.txt
+   31  date
+   32  cal
+   33  who
+   34  fdisk -l
+   35  ps -A
+   36  free -h
+   37  cp archivo.txt copia.txt
+   38  mv copia.txt nuevo.txt
+   39  history > /ksandoval712/comandos.txt
